@@ -25,7 +25,6 @@ Install dependencies
 npm install
 Environment variables
 Create a .env file in the project root:
-GNEWS_API_KEY=YOUR_GNEWS_API_KEY
 The .env file is ignored by Git.
 
 Running the App (Web)
